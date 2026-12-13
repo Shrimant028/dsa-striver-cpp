@@ -1,22 +1,22 @@
-#include<iostream>
+#include <iostream>
 using namespace std;
 
-void pattern8(int n){
-    
-    for(int i=0;i<n;i++){
-        for(int j=0;j<((n+i)-1);j++){
-            cout<<"- ";
-        }
-        // for(int j=)
-        cout<<""<<endl;
+void pattern8()
+{
+    int n = 5;
+    for (int i = 0; i < n; i++)
+    {
+        
+    for(int j=0;j<=i;j++){
+        cout<<"-";
     }
-   
+
+        cout << " " << endl;
+    }
 }
 
-
-int main(){
-    int n = 5;
-
-    pattern8(n);
+int main()
+{
+    pattern8();
     return 0;
 }
