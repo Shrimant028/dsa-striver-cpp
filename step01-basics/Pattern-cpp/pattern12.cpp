@@ -6,8 +6,18 @@ int main(){
 
     for(int i=1;i<=n;i++){
  
-    
+    for(int j=1;j<=i;j++){
+        cout<<j;
+    }
+    for(int j=((2*n));j>(2*i);j--){
+        cout<<"-";
+    }
+    for(int j=i;j>=i;j--){
+        cout<<j;
+    }
 
+
+    cout<<endl;
     }
 
     return 0;
