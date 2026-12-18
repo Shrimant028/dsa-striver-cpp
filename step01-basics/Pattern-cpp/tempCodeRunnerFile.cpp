@@ -1,3 +1,3 @@
-for(int j=0;j<;j++){
-        //     cout<<"-";
-        // }
+     for(int j=0;j<n;j++){
+                cout<<"*";
+            }
