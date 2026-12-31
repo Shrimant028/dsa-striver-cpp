@@ -5,7 +5,7 @@ int main(){
 
     int number = 1;
     int count = 0;
-    for(int i=0;i<1000;i++){
+    for(int i=0;number!=0;i++){
         number = number/10;
         count++;
         if(number==0){
