@@ -3,17 +3,14 @@ using namespace std;
 
 int main(){
 
-    int number = 1;
+    int number = 1234;
     int count = 0;
-    for(int i=0;number!=0;i++){
+    
+    while(number!=0){
         number = number/10;
         count++;
-        if(number==0){
-            break;
-        }
     }
     cout<<count<<endl;
-
 
     return 0;
 }
