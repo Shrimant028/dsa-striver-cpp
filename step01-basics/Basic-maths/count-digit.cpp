@@ -3,9 +3,12 @@ using namespace std;
 
 int main(){
 
-    int number = 1234;
+    int number = 152345;
     int count = 0;
     
+    if(number==0){
+        count+=1;
+    }
     while(number!=0){
         number = number/10;
         count++;
